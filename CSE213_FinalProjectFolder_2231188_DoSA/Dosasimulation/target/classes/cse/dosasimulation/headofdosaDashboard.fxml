@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="dashBoardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse.dosasimulation.HeadofdosaDashboardController">
+    <center>
+        <AnchorPane prefHeight="603.0" prefWidth="853.0" style="-fx-background-color: green;" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="86.0" layoutY="62.0" text="Head of Dosa Dashboard" textFill="#f8efef">
+               <font>
+                  <Font name="System Bold" size="17.0" />
+               </font>
+            </Label>
+         </children></AnchorPane>
+    </center>
+    <left>
+        <VBox prefHeight="400.0" prefWidth="240.0" style="-fx-background-color: offwhite;" BorderPane.alignment="CENTER">
+            <children>
+                <Button mnemonicParsing="false" onAction="#SubmitInformationofAcceptedClubOnActon" prefHeight="26.0" prefWidth="293.0" text="Submit information of Accepted club">
+                    <VBox.margin>
+                        <Insets top="50.0" />
+                    </VBox.margin>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#VIewClubarrangementsOnActon" prefHeight="26.0" prefWidth="286.0" text="VIew Accept Club arrangements ">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+                <Button layoutX="10.0" layoutY="55.0" mnemonicParsing="false" onAction="#SubmitConductedEventOnActon" prefHeight="26.0" prefWidth="283.0" text="submit conducted  Event details">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+                <Button layoutX="10.0" layoutY="80.0" mnemonicParsing="false" onAction="#viewEventdetalsOnActon" prefHeight="26.0" prefWidth="375.0" text="see event details ">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+                <Button layoutX="10.0" layoutY="105.0" mnemonicParsing="false" onAction="#submitallocatedLocationclubOnActon" prefHeight="26.0" prefWidth="331.0" text="Submit Allocate location for event">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+                <Button layoutX="10.0" layoutY="130.0" mnemonicParsing="false" onAction="#viewAlocatedclublocationOnActon" prefHeight="26.0" prefWidth="297.0" text="view Allocate club location arrangements  ">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+                <Button layoutX="10.0" layoutY="155.0" mnemonicParsing="false" onAction="#submitrulesOnActon" prefHeight="26.0" prefWidth="331.0" text="submit rules and regulations DOSA">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+                <Button layoutX="10.0" layoutY="180.0" mnemonicParsing="false" onAction="#ViewrulesOnActon" prefHeight="26.0" prefWidth="284.0" text="See rules and regulations">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#LogoutOnAction" prefHeight="26.0" prefWidth="247.0" text="Logout">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+            </children>
+        </VBox>
+    </left>
+</BorderPane>
